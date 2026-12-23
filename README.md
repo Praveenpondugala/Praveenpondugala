@@ -1,29 +1,22 @@
-Hi, I'm Praveen Pondugala👋
-Welcome to my GitHub profile! I’m a passionate full-stack web developer, an avid cricket enthusiast, and an open-minded individual eager to learn and explore new technologies.
+# Hi, I'm Praveen Pondugala 👋
 
-🚀 What I'm Building*
-I'm constantly working on exciting projects that leverage modern web technologies. 
+I build web applications and LLM-powered tools.
 
-## Currently, I'm particularly focused on:
+## Featured project
+**[WhatsApp Hackathon AI Agent](https://github.com/Praveenpondugala/whatsapp-hackathon-ai-agent)**: an AI agent that runs a hackathon over WhatsApp, with a React dashboard for organisers. FastAPI, Postgres with pgvector, document Q&A (RAG), LLM provider fallback, roles and audit log, Docker and CI.
 
+## Other work
+- [User Management API](https://github.com/Praveenpondugala/BuyerForeSight): FastAPI REST API with tests
+- [Disaster Response Coordination Platform](https://github.com/Praveenpondugala/Disaster-Response-Coordination-Platform): React, Node.js and Supabase
+- [Crop Recommendation with Soil Classification](https://github.com/Praveenpondugala/Crop-recommendation-system-with-soil-classification): CNN and XGBoost
 
-📊 Basics of data analysis using Python, with libraries like Pandas, NumPy, and Matplotlib for working with datasets and creating visualizations.
+## Skills
+- **Languages:** Python, JavaScript, TypeScript, Java
+- **Backend:** FastAPI, Flask, Node.js, Spring Boot
+- **Frontend:** React, Tailwind CSS
+- **Data and AI:** RAG, LLM APIs, pgvector, scikit-learn
+- **Tools:** Docker, GitHub Actions, PostgreSQL, MySQL
 
-🤖 Introduction to machine learning, exploring algorithms for classification and prediction using Scikit-learn and simple models in TensorFlow.
-
-💻 Writing clean and modular Python code, focusing on logic building, file handling, and automation.
-
-🌐 Core concepts of web development, including building frontends with HTML/CSS and backend APIs using Java Spring Boot and MySQL.
-
-☁️ Learning the basics of cloud computing with AWS services like IAM, EC2, and S3 to understand deployment and storage.
-
-
-## 💬 Let’s Connect
-
-📧 Email: praveenpondugala16@gmail.com
-🔗 LinkedIn: https://www.linkedin.com/in/praveenpondugala1213/
-
----
-
-_“The only way to do great work is to love what you do.” – Steve Jobs_
-
+## Contact
+- Email: praveenpondugala16@gmail.com
+- LinkedIn: https://www.linkedin.com/in/praveenpondugala1213/
