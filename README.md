@@ -18,5 +18,5 @@ I build web applications and LLM-powered tools.
 - **Tools:** Docker, GitHub Actions, PostgreSQL, MySQL
 
 ## Contact
-- Email: praveenchowdary916@gmail.com
+- Email: praveenpondugala16@gmail.com
 - LinkedIn: https://www.linkedin.com/in/praveenpondugala1213/
